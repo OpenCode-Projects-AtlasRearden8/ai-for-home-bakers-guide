@@ -1,0 +1,4 @@
+body {font-family: system-ui, sans-serif; margin: 2rem; line-height: 1.6; color: #111;}
+h1, h2, h3 {color: #333;} a {color: #0066cc; text-decoration: none;}
+a:hover {text-decoration: underline;}
+@media print { body {font-size: 12pt; margin: 0.5in; padding: 0; color: black;}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Troubleshooting Flowchart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{font-family:system-ui,Arial,sans-serif;max-width:800px;margin:auto;padding:1rem;line-height:1.6;color:#111}
+    h1,h2,h3{color:#333}
+    a{color:#0066cc;text-decoration:none}
+    a:hover{text-decoration:underline}
+    @media print{body{
+      font-size:12pt;margin:0.5in;padding:0;color:black;
+    }}
+  </style>
+</head>
+<body>
+<nav style="margin:1rem 0;padding:0.5rem;background:#f8f8f8;border-radius:4px">
+  <a href="index.html">Home</a>
+  <a href="getting-started.html">Getting Started</a>
+  <a href="bakers-percentages.html">Baker's Percentages</a>
+  <a href="multi-day-scheduling.html">Multi-Day Schedule</a>
+  <a href="troubleshooting.html">Troubleshooting</a>
+  <a href="worksheets.html">Worksheets</a>
+</nav><h1>Troubleshooting Flowchart</h1>Troubleshooting flowchart (text version)</h2>
+<div class="codehilite"><pre><span></span><code><span class="nx">START</span>
+<span class="err">│</span>
+<span class="err">├─</span><span class="w"> </span><span class="nx">Loaf</span><span class="w"> </span><span class="nx">didn</span><span class="err">'</span><span class="nx">t</span><span class="w"> </span><span class="nx">rise</span><span class="p">?</span>
+<span class="err">│</span><span class="w">   </span><span class="err">├─</span><span class="w"> </span><span class="nx">Starter</span><span class="w"> </span><span class="nx">active</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Feed</span><span class="w"> </span><span class="nx">starter</span><span class="p">,</span><span class="w"> </span><span class="nx">wait</span><span class="w"> </span><span class="mi">4</span><span class="nx">h</span><span class="p">,</span><span class="w"> </span><span class="nx">retry</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">├─</span><span class="w"> </span><span class="nx">Dough</span><span class="w"> </span><span class="nx">temp</span><span class="w"> </span><span class="nx">too</span><span class="w"> </span><span class="nx">low</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Move</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="nx">warmer</span><span class="w"> </span><span class="nx">spot</span><span class="p">,</span><span class="w"> </span><span class="nx">extend</span><span class="w"> </span><span class="nx">ferment</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">├─</span><span class="w"> </span><span class="nx">Not</span><span class="w"> </span><span class="nx">enough</span><span class="w"> </span><span class="nx">folds</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Add</span><span class="w"> </span><span class="nx">coil</span><span class="w"> </span><span class="nx">folds</span><span class="w"> </span><span class="nx">next</span><span class="w"> </span><span class="nx">bulk</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">└─</span><span class="w"> </span><span class="nx">Flour</span><span class="w"> </span><span class="k">type</span><span class="w"> </span><span class="nx">mismatch</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Adjust</span><span class="w"> </span><span class="nx">hydration</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">└─</span><span class="w"> </span><span class="nx">Hydration</span><span class="w"> </span><span class="nx">off</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Check</span><span class="w"> </span><span class="nx">scale</span><span class="p">,</span><span class="w"> </span><span class="nx">recalc</span>
+<span class="err">│</span>
+<span class="err">├─</span><span class="w"> </span><span class="nx">Crumb</span><span class="w"> </span><span class="nx">dense</span><span class="p">?</span>
+<span class="err">│</span><span class="w">   </span><span class="err">├─</span><span class="w"> </span><span class="nx">Gluten</span><span class="w"> </span><span class="nx">windowpane</span><span class="w"> </span><span class="nx">passed</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">More</span><span class="w"> </span><span class="nx">folds</span><span class="o">/</span><span class="nx">knead</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">├─</span><span class="w"> </span><span class="nx">Over</span><span class="err">‑</span><span class="nx">proofed</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Reduce</span><span class="w"> </span><span class="nx">proof</span><span class="w"> </span><span class="nx">time</span><span class="w"> </span><span class="mi">30</span><span class="w"> </span><span class="nx">min</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">└─</span><span class="w"> </span><span class="nx">Levain</span><span class="w"> </span><span class="nx">too</span><span class="w"> </span><span class="nx">small</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Increase</span><span class="w"> </span><span class="nx">levain</span><span class="w"> </span><span class="mi">5</span><span class="o">%</span>
+<span class="err">│</span>
+<span class="err">├─</span><span class="w"> </span><span class="nx">Crust</span><span class="w"> </span><span class="nx">burnt</span><span class="p">?</span>
+<span class="err">│</span><span class="w">   </span><span class="err">├─</span><span class="w"> </span><span class="nx">Oven</span><span class="w"> </span><span class="nx">temp</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="mi">475</span><span class="err">°</span><span class="nx">F</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Lower</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="mi">450</span><span class="err">°</span><span class="nx">F</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">├─</span><span class="w"> </span><span class="nx">Covered</span><span class="w"> </span><span class="nx">too</span><span class="w"> </span><span class="nx">long</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Uncover</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="nx">min</span><span class="w"> </span><span class="nx">earlier</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">└─</span><span class="w"> </span><span class="nx">Dutch</span><span class="w"> </span><span class="nx">oven</span><span class="w"> </span><span class="nx">size</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Use</span><span class="w"> </span><span class="nx">larger</span><span class="w"> </span><span class="nx">pot</span>
+<span class="err">│</span>
+<span class="err">├─</span><span class="w"> </span><span class="nx">Flavor</span><span class="w"> </span><span class="nx">flat</span><span class="p">?</span>
+<span class="err">│</span><span class="w">   </span><span class="err">├─</span><span class="w"> </span><span class="nx">Cold</span><span class="w"> </span><span class="nx">retard</span><span class="w"> </span><span class="p">&lt;</span><span class="w"> </span><span class="mi">12</span><span class="nx">h</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Extend</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="mi">24</span><span class="nx">h</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">├─</span><span class="w"> </span><span class="nx">Starter</span><span class="w"> </span><span class="nx">too</span><span class="w"> </span><span class="nx">new</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Build</span><span class="w"> </span><span class="nx">starter</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="nx">week</span><span class="w"> </span><span class="nx">before</span><span class="w"> </span><span class="nx">bake</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">   </span><span class="err">└─</span><span class="w"> </span><span class="nx">NO</span><span class="w"> </span><span class="err">→</span>
+<span class="err">│</span><span class="w">   </span><span class="err">│</span><span class="w">       </span><span class="err">│</span><span class="w">       </span><span class="err">└─</span><span class="w"> </span><span class="nx">Salt</span><span class="w"> </span><span class="nx">too</span><span class="w"> </span><span class="nx">high</span><span class="p">?</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">YES</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Reduce</span><span class="w"> </span><span class="nx">to</span><span class="w"> </span><span class="m m-Double">1.8</span><span class="o">%</span>
+<span class="err">│</span>
+<span class="err">└─</span><span class="w"> </span><span class="nx">Record</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="nx">Next</span><span class="w"> </span><span class="nx">bake</span>
+</code></pre></div>
+
+<h2>Bake log template</h2>
+<p>Print multiple copies. Fill one per bake.</p>
+<div class="codehilite"><pre><span></span><code>BAKE LOG
+Date: __________  Formula: __________
+
+STARTER
+Weight fed: ______ g
+Time fed: ______ AM/PM
+Activity (1-5): __
+Smell: ____________________
+
+DOUGH
+Total flour: ______ g
+Hydration: ______ %
+Mix start: ______ AM/PM
+Autolyse: ______ min
+Levain % flour: ______ %
+Salt: ______ g
+Sugar: ______ g
+
+BULK FERMENT
+Start: ______ AM/PM
+Temp: ______ °F
+Folds: ______ × ______ min
+End: ______ AM/PM
+
+COLD RETARD
+Start: ______ AM/PM
+Temp: ______ °F
+Duration: ______ h
+
+FINAL PROOF
+Start: ______ AM/PM
+Temp: ______ °F
+Duration: ______ h
+
+BAKE
+Oven preheat: ______ min @ ______ °F
+Covered: ______ min
+Uncovered: ______ min
+Internal temp: ______ °F
+
+RESULTS
+Oven spring: 1 2 3 4 5
+Crumb: 1 2 3 4 5
+Crust: 1 2 3 4 5
+Flavor: 1 2 3 4 5
+Notes: ______________________________________
+</code></pre></div>
+
+<h2>How to use the AI helper</h2>
+<p>The repo includes a small Python script <code>scripts/scale_formula.py</code> that reads a formula from <code>formulas/example.json</code> and prints scaled weights for any total flour amount. Run it offline:</p>
+<div class="codehilite"><pre><span></span><code>python<span class="w"> </span>scripts/scale_formula.py<span class="w"> </span>--flour<span class="w"> </span><span class="m">1000</span>
+</code></pre></div>
+
+<p>It outputs a ready-to-print table. The script is verified against baking science references and has unit tests.</p>
+</body>
+</html>
