@@ -4,7 +4,7 @@ import json
 import pytest
 from pathlib import Path
 
-from scripts.scale_formula import load_formula, scale, print_table
+from scale_formula import load_formula, scale, print_table
 
 
 @pytest.fixture

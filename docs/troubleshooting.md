@@ -53,3 +53,48 @@ After each bake, record the following in your log:
 - Flavor rating and notes.
 
 Compare the log entries over 3–4 weeks. Patterns emerge and you'll know exactly what to adjust.
+
+## Common failure checklist
+
+Work through this list in order. The first match is the most likely cause.
+
+1. Is the starter active (bubbly, doubled in 4–6 h)? No → feed the starter, wait 4 h, retry.
+2. Did the dough rise in the pan (oven spring)? No → check gluten development (windowpane test) and bulk ferment time.
+3. Is the crumb tunnely (long holes)? Usually under‑fermented or too dry. Add hydration, extend bulk, or fold more.
+4. Is the crumb flat and tight? Over‑fermented or under‑hydrated. Reduce proof time, increase hydration slightly.
+5. Is the crust hard and crackly? Oven too hot, or over‑baked. Lower to 450°F, tent with foil, check internal temp.
+6. Is the flavor flat? Add longer cold retard, or strengthen starter activity.
+
+## Score cards for recording
+
+Use a 1–5 scale (1 = poor, 5 = excellent) for each bake:
+- Crumb texture (open vs. tight, holes present).
+- Crust color and crispness.
+- Sourness (mild / medium / sharp).
+- Oven spring.
+- Overall success.
+
+## AI prompts for troubleshooting (run locally, offline)
+
+- "My loaf baked but the crumb is dense. What are the top three likely causes and fixes?"
+- "I want a more open crumb with 70% hydration and a mild sour. Suggest formula changes."
+- "List the first four questions I should ask when a sourdough loaf doesn't rise."
+
+
+## Quick-reference score guide
+
+Use this after every bake to record what worked and what to adjust next time.
+
+| Score | Crumb | Crust | Flavor | Notes |
+|---|---|---|---|---|
+| 5 | Open, big holes, good structure | Crisp, golden-brown, even color | Balanced, pleasant tang | "First bake that really held its shape" |
+| 4 | Mostly open, a few tight spots | Crisp, slightly pale | Mild sour | "Forgot to cold-retard 12 h" |
+| 3 | Dense, few holes | Medium brown, some cracks | Flat | "Over-proofed, collapsed a bit" |
+| 2 | Very tight, like sandwich bread | Burnt or soft | Too sharp/tangy | "Starter was young" |
+| 1 | Mushy, collapsed | Very dark/bitter | Overpowering sour | "Discard the whole batch" |
+
+This table is also available on the printable worksheets page.
+
+## Next steps
+
+Pick one score per bake. Over 10 bakes you'll see patterns: e.g., "every time the crumb scores 2, it's because I skipped the final fold." Use these patterns to tweak your next formula.

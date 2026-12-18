@@ -28,6 +28,22 @@ Artisan breads often need 24–48 hours of fermentation for flavor and texture. 
 - Have a gap between feeds? Keep levain in fridge; bring out 2 hours before mixing.
 - Shift feed times by ±1 hour without hurting the starter.
 
+## Sample three-day calendar (800 g flour)
+
+| Day | Time | Action |
+|---|---|---|
+| Mon | Evening | Mix levain (20 g starter + 100% hydration) |
+| Tue | Morning | Autolyse 30 min, add levain & salt, bulk ferment 4 h |
+| Wed | Night | Fridge storage or skip if baking day |
+| Thu | Morning | Shape, cold retard overnight |
+| Fri | Evening | Bake covered 20 min, uncover 20 min |
+
+**Busy-weekday shift:** If you only have Saturday evening free, move everything forward:
+- Sat AM: mix levain
+- Sun AM: autolyse/bulk
+- Mon PM: cold retard
+- Tue PM: bake
+
 ## Tools to help you plan
 
 - **Feeding calendar:** Print the calendar in `worksheets.md` and mark each feed.
@@ -37,3 +53,4 @@ Artisan breads often need 24–48 hours of fermentation for flavor and texture. 
 Example AI prompt: "Generate a three-day bake schedule for 800 g total flour, 65% hydration, 20% levain, cold retard overnight."
 
 The script outputs a printable table with exact times and temperatures for your location.
+

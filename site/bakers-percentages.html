@@ -69,7 +69,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Real example:</strong> Mark, an artisan baker in Chicago, writes his formula on index cards. When he needs to double the batch for a weekend market, he multiplies every percentage by 2 — no re-deriving. He catches errors before baking because the card is printed once and laminated.</p>
+<p><strong>Real example:</strong> Mark, an artisan baker in Chicago, writes his formula on index cards. When he needs to double the batch for a weekend market, he multiplies every percentage by 2 — no re‑deriving. He catches errors before baking because the card is printed once and laminated.</p>
 <h2>Scaling up or down</h2>
 <ul>
 <li><strong>Doubling:</strong> Multiply every percentage by 2.</li>
@@ -77,12 +77,57 @@
 <li><strong>Adding a new ingredient:</strong> Add its percentage to the total flour portion first, then adjust others proportionally.</li>
 </ul>
 <p>When scaling, keep the hydration ratio consistent. If you change the flour type but not the hydration, the dough structure changes.</p>
+<h2>Hydration math explained</h2>
+<p>Hydration = (total water weight ÷ total flour weight) × 100.</p>
+<p>If you have 500 g flour and 325 g water, hydration = 325 ÷ 500 × 100 = 65%.</p>
+<p>To target a new hydration, keep flour weight and adjust water:</p>
+<div class="codehilite"><pre><span></span><code>new_water = target_hydration% × flour_g ÷ 100
+</code></pre></div>
+
+<p>Example: 500 g flour, you want 70% hydration → new_water = 0.70 × 500 = 350 g.</p>
+<p>Conversely, if you have a fixed water amount and want to find hydration:</p>
+<div class="codehilite"><pre><span></span><code>hydration = water_g ÷ flour_g × 100
+</code></pre></div>
+
+<h2>Converting volume to weight (approximate)</h2>
+<table>
+<thead>
+<tr>
+<th>Ingredient</th>
+<th>Grams per cup (approx)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bread flour</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Whole wheat flour</td>
+<td>115</td>
+</tr>
+<tr>
+<td>Water</td>
+<td>240</td>
+</tr>
+</tbody>
+</table>
+<p>Always use a kitchen scale for accuracy — volume measurements vary with flour density and how you scoop.</p>
+<h2>AI prompt for scaling</h2>
+<p>"Scale this formula to 1200 g total flour, 65% hydration, 20% levain, 2% salt, 1% sugar. Output each ingredient weight in grams and a print‑ready table."</p>
 <h2>Common mistakes beginners make</h2>
 <ol>
 <li>Using grams instead of percentages → recalc from scratch.</li>
 <li>Skipping the levain feed before shaping → dough won't rise properly.</li>
 <li>Ignoring temperature: cold dough ferments slower; warm dough rises faster.</li>
+<li>Adding salt at the same time as levain → can inhibit fermentation.</li>
 </ol>
 <p>Verify your scaled formulas against a trusted reference like King Arthur Baking or The Bread Baker's App, but always check with your own observations during proofing.</p>
+<h2>Real-world examples</h2>
+<ul>
+<li><strong>Weekend market bake:</strong> Double the base formula (all percentages × 2), autolyse 30 min, bulk ferment 3–4 h, shape, cold retard overnight, bake day after.</li>
+<li><strong>Busy weekday:</strong> Skip cold retard, shape and proof at room temp 2–3 h, bake evening.</li>
+<li><strong>Travel/away:</strong> Keep jar in fridge between feeds; bring out 4 hours before mixing.</li>
+</ul>
 </body>
 </html>
