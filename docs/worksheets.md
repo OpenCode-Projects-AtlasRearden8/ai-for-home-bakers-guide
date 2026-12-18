@@ -162,3 +162,5 @@ python scripts/scale_formula.py --flour 1000
 ```
 
 It outputs a ready-to-print table. The script is verified against baking science references and has unit tests.
+
+See also the [Getting Started](getting-started.html), [Baker's Percentages](bakers-percentages.html), [Multi-Day Schedule](multi-day-scheduling.html), and [Troubleshooting](troubleshooting.html) pages.

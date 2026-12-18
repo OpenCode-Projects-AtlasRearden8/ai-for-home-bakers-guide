@@ -76,6 +76,8 @@ Always use a kitchen scale for accuracy — volume measurements vary with flour 
 
 Verify your scaled formulas against a trusted reference like King Arthur Baking or The Bread Baker's App, but always check with your own observations during proofing.
 
+See also the [Getting Started](getting-started.html), [Multi-Day Schedule](multi-day-scheduling.html), and [Printable Worksheets](worksheets.html) pages.
+
 ## Real-world examples
 
 - **Weekend market bake:** Double the base formula (all percentages × 2), autolyse 30 min, bulk ferment 3–4 h, shape, cold retard overnight, bake day after.

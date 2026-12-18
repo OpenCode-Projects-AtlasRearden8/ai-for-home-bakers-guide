@@ -79,6 +79,6 @@ A: Yes. A fresh, active levain is the foundation of a good rise. Feed your start
 **Q: Can I switch flour types mid‑stream?**  
 A: Yes, but the starter may take a day or two to adjust. Mix the new flour in gradually over 2–3 feeds.
 
-See `troubleshooting.md` for a flowchart.
+See `troubleshooting.md` for a flowchart, and the [Baker's Percentages](bakers-percentages.html), [Multi-Day Schedule](multi-day-scheduling.html), [Printable Worksheets](worksheets.html), and [Troubleshooting Flowchart](troubleshooting-flowchart.html) pages on the site.
 
 

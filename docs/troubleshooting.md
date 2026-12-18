@@ -98,3 +98,5 @@ This table is also available on the printable worksheets page.
 ## Next steps
 
 Pick one score per bake. Over 10 bakes you'll see patterns: e.g., "every time the crumb scores 2, it's because I skipped the final fold." Use these patterns to tweak your next formula.
+
+See also the [Getting Started](getting-started.html), [Baker's Percentages](bakers-percentages.html), [Multi-Day Schedule](multi-day-scheduling.html), and [Printable Worksheets](worksheets.html) pages.

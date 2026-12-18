@@ -54,3 +54,5 @@ Example AI prompt: "Generate a three-day bake schedule for 800 g total flour, 65
 
 The script outputs a printable table with exact times and temperatures for your location.
 
+See also the [Getting Started](getting-started.html), [Baker's Percentages](bakers-percentages.html), and [Printable Worksheets](worksheets.html) pages.
+
